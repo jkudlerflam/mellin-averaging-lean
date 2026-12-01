@@ -1,0 +1,7 @@
+L 32768 M 799 tau 0.5 144s
+Omega   2  E_W F 0.8155  gap 0.13436 +- 0.00210  rel 0.1648  pred 0.1592  rel*Omega 0.330
+Omega   4  E_W F 0.8155  gap 0.07208 +- 0.00090  rel 0.0884  pred 0.0796  rel*Omega 0.354
+Omega   8  E_W F 0.8155  gap 0.03335 +- 0.00034  rel 0.0409  pred 0.0398  rel*Omega 0.327
+Omega  16  E_W F 0.8155  gap 0.01584 +- 0.00013  rel 0.0194  pred 0.0199  rel*Omega 0.311
+
+[exited with code 0]
